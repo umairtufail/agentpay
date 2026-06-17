@@ -1,0 +1,5 @@
+# Requires Python 3.10+ (livekit-agents / aiohttp do not support 3.9)
+livekit-agents[silero,openai]>=1.0.0
+python-dotenv>=1.0.0
+# Windows: newer onnxruntime wheels often fail with "DLL load failed" on import.
+onnxruntime==1.19.2; sys_platform == "win32"

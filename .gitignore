@@ -1,0 +1,17 @@
+node_modules
+.next
+dist
+out
+.env
+.env.local
+.turbo
+coverage
+typechain-types
+artifacts
+cache
+.venv
+__pycache__
+*.pyc
+.DS_Store
+*.log
+.promptfoo

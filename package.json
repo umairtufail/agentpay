@@ -1,0 +1,22 @@
+{
+  "name": "agentpay",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "pnpm --filter agentpay-web dev",
+    "build": "pnpm --filter agentpay-web build",
+    "test": "pnpm --filter @agentpay/agent-core test",
+    "lint": "pnpm --filter agentpay-web lint",
+    "contract:test": "cd contracts && npx hardhat test",
+    "contract:deploy:sepolia": "cd contracts && npx hardhat run scripts/deploy.ts --network baseSepolia",
+    "promptfoo:eval": "npx promptfoo@latest eval -c tests/promptfoo/promptfooconfig.yaml",
+    "promptfoo:redteam": "npx promptfoo@latest redteam run -c tests/promptfoo/promptfooconfig.yaml",
+    "voice:dev": "cd services/voice-agent && python agent.py dev"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
