@@ -27,7 +27,7 @@ Built for the Bitrefill × Purchase 2026 hackathon.
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/<your-username>/agentpay.git
+git clone https://github.com/umairtufail/agentpay.git
 cd agentpay
 npm install
 npm run build --workspace=@agentpay/agent-core
