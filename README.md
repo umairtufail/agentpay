@@ -6,6 +6,8 @@ Type what you want → the agent searches Bitrefill → you pick a product → i
 
 Built for the Bitrefill × Purchase 2026 hackathon.
 
+**Live demo:** [github.com/umairtufail/agentpay](https://github.com/umairtufail/agentpay)
+
 ---
 
 ## What you need
